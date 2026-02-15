@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</head>
+<body>
+    <!-- TEXT CHANGE AMD GET -->
+     <p id="demo">Hello World!</p>
+     <button id="get" style="background-color: wheat;">Get Text</button>
+     <button id="set" style="background-color: goldenrod;">Set Text</button>
+
+     <script>
+        $(document).ready(function(){
+            $("#get").click(function(){
+                alert($("#demo").text()); //get text
+            });
+
+            $("#set").click(function(){
+                $("#demo").text("New Text Here!"); //set text
+            });
+        });
+     </script>
+     
+     <!-- HTML -->
+      <p id="demo2"><b>Bold Text</b></p>
+      <button id="getHtml" style="background-color: burlywood;">Get HTML</button>
+      <button id="setHtml" style="background-color: wheat;">Set HTML</button> <br> <br>
+
+      <script>
+        $(document).ready(function(){
+            $("#getHtml").click(function(){
+                alert($("#demo2").html()); //get html
+            });
+            $("#setHtml").click(function(){
+                alert($("#demo2").html("<i>Italic Text Now</i>")); //set html
+            });
+        });
+      </script>
+
+      <!-- VALUE GET OR SET INPUT FIELD VALUE-->
+       <input type="text" id="name" value="my name" style="background-color: bisque;">
+       <button id="getval" style="background-color: orange;">Get Value</button>
+       <button id="setval" style="background-color: yellow;">Set Value</button> <br> <br>
+
+       <script>
+        $(document).ready(function(){
+            $("#getval").click(function(){
+                alert($("#name").val());
+            });
+
+            $("#setval").click(function(){
+                $("#name").val("New Name");
+            });
+        });
+       </script>
+
+       <!-- CHANGE ATTRIBUTES GET OR SET ATTRIBUTE VALUES -->
+        <img id="myImg" src="https://cms.imgworlds.com/assets/e3873302-212a-4c3a-aab3-c3bee866903c.jpg?key=home-gallery">
+        <button id="changeImg" style="background-color: burlywood;">Change Image</button>
+
+        <script>
+            // $(document).ready(function(){
+            //     $("#changeImg").click(function(){
+            //         $("#myImg").attr("src", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmLy-3v-ma8SdfQ_MADiW-IWpzHB3GuQGHPw&s")
+            //     });
+            // });
+
+            $("#changeImg").click(() => {
+                $("#myImg").attr("src",
+                    $("#myImg").attr("src") === "https://cms.imgworlds.com/assets/e3873302-212a-4c3a-aab3-c3bee866903c.jpg?key=home-gallery" ? "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmLy-3v-ma8SdfQ_MADiW-IWpzHB3GuQGHPw&s" : "https://cms.imgworlds.com/assets/e3873302-212a-4c3a-aab3-c3bee866903c.jpg?key=home-gallery"
+                );;
+            });
+        </script>
+
+        <!-- HTML ELEMENT ADD REMOVE ELEMENTS -->
+         <p id="content">Hello</p>
+         <button id="append">Append</button>
+         <button id="prepend">Prepend</button>
+         <button id="remove">Remove</button>
+
+         <script>
+            $(document).ready(function(){
+                $("#append").click(function(){
+                    $("#content").append(" World");
+                });
+
+                $("#prepend").click(function(){
+                $("#content").prepend("Hi, ");
+                });
+
+                $("#remove").click(function(){
+                $("#content").remove("");
+                });
+            })
+         </script>
+
+        
+
+
+
+     
+</body>
+</html>

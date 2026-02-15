@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Effects</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</head>
+<body>
+
+    <!-- HIDE,SHOW,TOGGLE -->
+    <p id="text">Hello, This is JQuery Effects!</p>
+    <button id="btnHide" style="background-color: green;">Hide</button>
+    <button id="btnShow" style="background-color: chartreuse;">Show</button>
+    <button id="btnToggle" style="background-color: olivedrab;">Toggle</button> <br><br>
+
+    <script>
+    $(document).ready(function(){
+        $("#btnHide").click(function(){
+            $("#text").hide();
+         });
+        $("#btnShow").click(function(){
+            $("#text").show();
+        });
+        $("#btnToggle").click(function(){
+            $("#text").toggle();
+        });
+    });
+    </script>
+
+    <!-- FADEIN.FADEOUT,FADETOGGLE,FADETO -->
+     <div id="box" style="width: 100px; height: 100px; background-color: green;"></div> <br> <br>
+     <button id="fadeIn" style="background-color: green;">Fade In</button>
+     <button id="fadeOut" style="background-color: greenyellow;">Fade Out</button>
+     <button id="fadeToggle" style="background-color: olive;">Fade Toggle</button>
+     <button id="fadeTo" style="background-color: olivedrab;">Fade To (0.5)</button> <br> <br>
+
+     <script>
+        $(document).ready(function(){
+           $("#fadeIn").click(function(){
+            $("#box").fadeIn(1000);
+           });
+           $("#fadeOut").click(function(){
+            $("#box").fadeOut(1000);
+           });
+           $("#fadeToggle").click(function(){
+            $("#box").fadeToggle(1000);
+           });
+           $("#fadeTo").click(function(){
+            $("#box").fadeTo(1000, 0.5);
+           });
+        });
+     </script>
+
+     <!-- SLIDEDOWN,SLIDEUP,SLIDETOGGLE -->
+      <button id="slideToggle" style="background-color: greenyellow;">Slide Menu</button> <br> <br>
+      <div id="menu" style="width: 100px; background-color: green; padding: 10px; display: none;">
+        <p>Menu Item 1</p>
+        <p>Menu Item 2</p>
+        <p>Menu Item 3</p>
+      </div>
+
+      <script>
+        $(document).ready(function(){
+            $("#slideToggle").click(function(){
+                $("#menu").slideToggle(1000);
+            });
+        });
+      </script>
+</body>
+</html>

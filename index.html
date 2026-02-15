@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+
+    // jquery is javascript library designed to simplify html document traversal,event handling,animatoon
+    //instead of long js code you can write short east to right code
+    //$(selector).action()
+     //$jquery object
+     //selector what do you want to selct(id class tag)
+     //action () what do you want to do with it
+     //html nte akath kodkkunna body section nadannen shehsam head nte akath ulla action work avan vendi document.ready
+
+        $(document).ready(function(){
+            $(".para").hide()
+            $(".para2").show()
+
+            $("#change").click(function(){
+                $("#text").css("color","red")
+                $("#text").css("background","green")
+            })
+
+            $("#getColor").click(function(){
+                var getColorValue = $("#text2").css("color")
+
+                alert("color is: "+ getColorValue)
+            })
+        })
+
+    </script>
+</head>
+<body>
+    <p class="para">Lorem, ipsum.</p>
+    <p class="para2" style="display: none;">Lorem, ipsum dolor.</p>
+   
+    <p id="text" style="color: blueviolet;">Change Color</p>
+    <button id="change">Make Red</button>
+
+    <p id="text2" style="color: blue;">Lorem ipsum dolor sit.</p>
+    <button id="getColor">Get Color</button>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+
+        $(document).ready(function(){
+            $("#clickBox").click(function(){
+                $(this).css("background-color","wheat").text("Clicked")
+            })
+        })
+
+        
+        $(document).ready(function(){
+            $("#clickBox").dblclick(function(){
+                $(this).css("background-color","red").text("Clicked")
+            })
+        })
+
+    $(document).ready(function(){ 
+        $("#hoverBox").hover(
+            function () {
+                $(this).addClass("highlight").text("Mouse is over me!");
+            },
+            function () {
+                $(this).removeClass("highlight").text("Hover over me");
+            }
+        )
+
+    });
+
+
+    $(document).ready(function(){
+        $("#mouseEnterLeaveBox").mouseenter(function(){
+            $(this).css("background-color", "pink").text("Mouse Entered!");
+        });
+
+        $("#mouseEnterLeaveBox").mouseleave(function(){
+            $(this).css("background-color", "lightblue").text("Mouse Left!");
+        });
+
+    })
+        
+
+    </script>
+</head>
+<body>
+    <!-- basic events -->
+    <!-- common events
+      1.click() when element is clicked
+      2.dblclick() double click
+      3.hover() mouse over and out 
+      4.mouseenter() / mouseleave() - enter/leave without triggering multiple times-->
+
+      <div id="clickBox" style="background-color: blue;">Click Me</div> 
+
+      <div id="hoverBox" class="box">Hover Over Me</div>
+
+      <div id="mouseEnterLeaveBox" class="box">Mouse Enter/Leave</div>
+    
+</body>
+</html>
